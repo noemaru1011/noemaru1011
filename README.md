@@ -2,12 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%2C%20I'm%20noemaru1011&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20things%20%7C%20Learning%20every%20day&descAlignY=58&descSize=16" />
 
-<a href="https://github.com/noemaru1011">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Web/Platform Engineer;Always+shipping;Keep+pushing+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
-
----
-
 ## ⚡ Today's Status
 
 <div align="center">
