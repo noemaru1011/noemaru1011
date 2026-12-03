@@ -9,7 +9,7 @@
 <!-- PUSH_STATUS:START -->
 <img src="docs/week.gif" width="200" alt="status" />
 
-**Today's pushes: 1**
+**Today's pushes: 0**
 <!-- PUSH_STATUS:END -->
 
 </div>
