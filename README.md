@@ -1,24 +1,26 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%2C%20I'm%20noemaru1011&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20things%20%7C%20Learning%20every%20day&descAlignY=58&descSize=16" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=400&section=header&text=Hello%20World!%20I'm%20noemaru1011&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=50" />
 
-## ⚡ Today's Status
-
-<div align="center">
+## ⚡ Yesterday's Status
 
 <!-- PUSH_STATUS:START -->
-<img src="docs/week.gif" width="200" alt="status" />
+<img src="docs/week.gif" width="100" alt="status" />
 
-**Today's pushes: 0**
+**Yesterday's pushes: 0**
 <!-- PUSH_STATUS:END -->
 
-</div>
+## My Apps
 
----
+| Preview | Repository |
+| :---: | :--- |
+| <a href="https://github.com/noemaru1011/my-ui-catalog"><img src="docs/my-ui-catalog.png" width="400" alt="UIカタログ" /></a> | **UIカタログ**<br>[![Repo](https://img.shields.io/badge/GitHub-noemaru1011%2Fmy--ui--catalog-181717?style=flat-square&logo=github)](https://github.com/noemaru1011/my-ui-catalog)<br>[![Storybook](https://img.shields.io/badge/Storybook-Preview-181717?style=flat-square&logo=storybook&logoColor=white&labelColor=E11D48)](https://noemaru1011.github.io/my-ui-catalog) |
+| <a href="https://github.com/noemaru1011/TrashBot-app"><img src="docs/LINEBOT.png" width="400" alt="LINEBOT" /></a> | **LINEBOT**<br>[![Repo](https://img.shields.io/badge/GitHub-noemaru1011%2FTrashBot--app-181717?style=flat-square&logo=github)](https://github.com/noemaru1011/TrashBot-app)<br>[![Repo](https://img.shields.io/badge/GitHub-noemaru1011%2FTrashBot--data-181717?style=flat-square&logo=github)](https://github.com/noemaru1011/TrashBot-data) |
+| <a href="https://github.com/noemaru1011/nomikai-sasou-man"><img src="docs/nomikai-sasou-man.png" width="400" alt="飲み会誘うマンforAIハッカソン" /></a> | **飲み会誘うマンforAIハッカソン**<br>[![Repo](https://img.shields.io/badge/GitHub-noemaru1011%2Fnomikai--sasou--man-181717?style=flat-square&logo=github)](https://github.com/noemaru1011/nomikai-sasou-man) |
+| <a href="https://github.com/noemaru1011/zundamon-pass-gen"><img src="docs/password-zunta.png" width="400" alt="ずんだもんパスワードジェネレータ" /></a> | **ずんだもんパスワードジェネレータ**<br>[![Repo](https://img.shields.io/badge/GitHub-noemaru1011%2Fzundamon--pass--gen-181717?style=flat-square&logo=github)](https://github.com/noemaru1011/zundamon-pass-gen) |
+| <a href="https://github.com/noemaru1011/PhotoStocktake"><img src="docs/photo-stocktake.png" width="400" alt="写真棚卸アプリ" /></a> | **写真棚卸アプリ**<br>[![Repo](https://img.shields.io/badge/GitHub-noemaru1011%2FPhotoStocktake-181717?style=flat-square&logo=github)](https://github.com/noemaru1011/PhotoStocktake) |
 
 ## 🛠 Tech Stack
-
-<div align="center">
 
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -30,6 +32,7 @@
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/Turso-4FF8D2?style=flat-square&logo=turso&logoColor=black" />
 <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
+
 </div>
 
 ---

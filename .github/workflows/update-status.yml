@@ -2,7 +2,7 @@ name: Update push status
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "0 16 * * *" # JST 01:00 (UTC 16:00)
   workflow_dispatch:
 
 permissions:
@@ -14,16 +14,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Count today's pushes (JST)
+      - name: Count yesterday's pushes (JST)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USER_NAME: ${{ github.repository_owner }}
         run: |
-          TODAY=$(TZ=Asia/Tokyo date +%Y-%m-%d)
+          YESTERDAY=$(TZ=Asia/Tokyo date -d 'yesterday' +%Y-%m-%d)
           COUNT=$(gh api --paginate "users/$USER_NAME/events?per_page=100" \
             --jq '.[] | select(.type=="PushEvent")
                   | (.created_at | fromdateiso8601 + 32400 | strftime("%Y-%m-%d"))' \
-            | grep -c "^$TODAY$" || true)
+            | grep -c "^$YESTERDAY$" || true)
           echo "COUNT=${COUNT:-0}" >> "$GITHUB_ENV"
 
       - name: Update README
@@ -34,8 +34,8 @@ jobs:
           img, count = os.environ["IMG"], os.environ["COUNT"]
           block = (
               "<!-- PUSH_STATUS:START -->\n"
-              f'<img src="{img}" width="200" alt="status" />\n\n'
-              f"**Today's pushes: {count}**\n"
+              f'<img src="{img}" width="100" alt="status" />\n\n'
+              f"**Yesterday's pushes: {count}**\n"
               "<!-- PUSH_STATUS:END -->"
           )
           s = open("README.md", encoding="utf-8").read()
